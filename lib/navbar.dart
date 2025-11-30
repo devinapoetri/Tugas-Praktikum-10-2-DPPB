@@ -40,9 +40,6 @@ class TabBasePage extends StatelessWidget {
   //   }
   // }
 
-  // class TabBasePage extends StatelessWidget {
-  //   const TabBasePage({super.key});
-
   @override
   Widget build(BuildContext context) {
     return DefaultTabController(
