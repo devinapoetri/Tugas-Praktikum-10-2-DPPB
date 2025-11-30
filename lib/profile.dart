@@ -43,7 +43,7 @@ class ProfilePage extends StatelessWidget {
       ),
     );
 
-    return textSection; // <--- kamu harus return widget ini
+    return textSection; 
   }
 }
 
